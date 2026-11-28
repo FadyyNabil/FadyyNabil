@@ -1,6 +1,6 @@
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=3FB950&center=true&vCenter=true&width=650&lines=Hi+there%2C+I'm+Fady+Nabil+%F0%9F%91%8B;Business+Information+Systems+student+in+Cairo;Aspiring+full-stack+developer;Building+Sho8lana+with+ASP.NET+Core)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=3FB950&center=true&vCenter=true&width=650&lines=Hi+there%2C+I'm+Fady+Nabil+%F0%9F%91%8B;Business+Information+Systems+student+in+Cairo;Aspiring+full-stack+developer;Building+Nudge+with+ASP.NET+Core)](https://git.io/typing-svg)
 
 </div>
 
@@ -8,7 +8,7 @@
 
 - Business Information Systems student at Capital University, Cairo
 - Aspiring full-stack developer: ASP.NET Core, EF Core, SQL Server, Angular
-- Building [Sho8lana](https://github.com/FadyyNabil/sho8lana), a mini freelance marketplace
+- Building [Nudge](https://github.com/FadyyNabil/nudge), a mini freelance marketplace
 - Portfolio: [portfolio.fady-n-gwargeous.workers.dev](https://portfolio.fady-n-gwargeous.workers.dev)
 
 ## GitHub Stats

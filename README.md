@@ -16,7 +16,7 @@
 <div align="center">
 
 <img height="170" alt="Fady's GitHub stats" src="https://github-readme-stats.vercel.app/api?username=FadyyNabil&show_icons=true&bg_color=0d1117&title_color=3fb950&icon_color=3fb950&text_color=c9d1d9&border_color=30363d" />
-<img height="170" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=FadyyNabil&layout=compact&bg_color=0d1117&title_color=3fb950&text_color=c9d1d9&border_color=30363d" />
+<img height="180" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=FadyyNabil&layout=compact&bg_color=0d1117&title_color=3fb950&text_color=c9d1d9&border_color=30363d" />
 
 [![GitHub Streak](https://streak-stats.demolab.com?user=FadyyNabil&background=0D1117&border=30363D&ring=3FB950&fire=3FB950&currStreakLabel=3FB950&sideLabels=3FB950&currStreakNum=C9D1D9&sideNums=C9D1D9&dates=C9D1D9)](https://git.io/streak-stats)
 
